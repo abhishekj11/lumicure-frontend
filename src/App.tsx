@@ -10,6 +10,7 @@ import { supabase, type Test, type Package } from '@/lib/supabase';
 type Page = 'home' | 'book' | 'reports' | 'tests';
 
 export default function App() {
+
   const [page, setPage] = useState<Page>('home');
   const [tests, setTests] = useState<Test[]>([]);
   const [packages, setPackages] = useState<Package[]>([]);
